@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financiamento Legal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container-principal">
+    <!-- Cabeçalho com título e botão de tema -->
+    <header class="cabecalho">
+      <div class="marca">
+        <span class="icone-casa" aria-hidden="true">🏠</span>
+        <h1>Financiamento Legal</h1>
+      </div>
+      <button id="btn-tema" class="btn-secundario" type="button" aria-label="Alternar tema claro ou escuro">
+        🌓 Tema
+      </button>
+    </header>
+
+    <!-- Tela Inicial -->
+    <section id="tela-inicio" class="cartao tela ativa">
+      <h2>Bem-vindo à Imobiliária Confiança!</h2>
+      <p>Ajude os clientes a conferir propostas de entrada, reforma e parcelas da casa própria.</p>
+      <p>Calcule o valor final com <strong>descontos</strong> ou <strong>juros</strong> e clique na resposta certa para fechar negócios seguros!</p>
+      <ul class="regras-rapidas">
+        <li>📋 <strong>8 rodadas</strong> com dificuldade crescente</li>
+        <li>❤️ <strong>3 vidas</strong> (corações de confiança)</li>
+        <li>💡 Explicação rápida a cada resposta</li>
+      </ul>
+      <button id="btn-comecar" class="btn-primario" type="button">Começar o Jogo</button>
+    </section>
+
+    <!-- Tela do Jogo -->
+    <section id="tela-jogo" class="cartao tela">
+      <div class="barra-status">
+        <div class="status-item" id="texto-rodada">Rodada 1 de 8</div>
+        <div class="status-item" id="texto-vidas" aria-label="Vidas restantes">❤️❤️❤️</div>
+        <div class="status-item" id="texto-pontos">Pontos: 0</div>
+      </div>
+
+      <div class="ficha-proposta">
+        <span id="etiqueta-tipo" class="etiqueta">Desconto à Vista</span>
+        <h2 id="titulo-proposta">Proposta do Cliente</h2>
+        <p id="descricao-proposta" class="texto-proposta">Carregando desafio...</p>
+      </div>
+
+      <!-- Opções de resposta (botões grandes para celular e PC) -->
+      <div id="area-opcoes" class="grade-opcoes"></div>
+
+      <!-- Caixa de explicação após escolher -->
+      <div id="caixa-feedback" class="feedback oculto" role="status" aria-live="polite">
+        <p id="titulo-feedback" class="feedback-titulo"></p>
+        <p id="texto-feedback" class="feedback-texto"></p>
+        <button id="btn-proxima" class="btn-primario" type="button">Próxima Rodada</button>
+      </div>
+    </section>
+
+    <!-- Tela Final -->
+    <section id="tela-fim" class="cartao tela">
+      <h2 id="titulo-final">Fim de Expediente!</h2>
+      <p id="mensagem-final" class="texto-final"></p>
+      <div class="resumo-final">
+        <p><strong>Pontuação final:</strong> <span id="pontos-finais">0</span> de 800</p>
+        <p><strong>Rodadas concluídas:</strong> <span id="rodadas-finais">0</span> de 8</p>
+      </div>
+      <button id="btn-reiniciar" class="btn-primario" type="button">Jogar Novamente</button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "slug": "financiamento-legal",
+  "title": "Financiamento Legal",
+  "author": "Esther",
+  "authorClass": "8º ano A",
+  "discipline": "Educação Financeira",
+  "grades": ["8º ano"],
+  "tags": ["educacao-financeira", "porcentagem", "juros", "descontos", "financiamento"],
+  "description": "Calcule descontos à vista e juros simples em propostas de financiamento de casa para fechar negócios confiáveis.",
+  "instructions": "Leia cada proposta imobiliária, calcule o valor final com desconto ou juros e clique na resposta correta antes de perder suas 3 vidas.",
+  "duration": "3 min",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "cover": "cover.svg",
+  "createdAt": "2026-12-04"
+}

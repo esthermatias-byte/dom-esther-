@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="cartao" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1600" height="900" fill="url(#fundo)" />
+
+  
+  <circle cx="220" cy="180" r="240" fill="#3b82f6" opacity="0.18" />
+  <circle cx="1420" cy="760" r="300" fill="#22c55e" opacity="0.16" />
+
+  
+  <g transform="translate(180, 230)">
+    
+    <rect x="60" y="180" width="320" height="230" rx="16" fill="url(#cartao)" />
+    
+    <polygon points="20,190 220,30 420,190" fill="#3b82f6" />
+    
+    <rect x="185" y="280" width="70" height="130" rx="8" fill="#1d4ed8" />
+    <circle cx="240" cy="348" r="6" fill="#facc15" />
+    
+    <rect x="95" y="230" width="60" height="60" rx="8" fill="#93c5fd" />
+    <rect x="285" y="230" width="60" height="60" rx="8" fill="#93c5fd" />
+    
+    <circle cx="375" cy="385" r="56" fill="#16a34a" stroke="#ffffff" stroke-width="8" />
+    <polyline points="348,385 368,405 405,365" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  
+  <g transform="translate(680, 210)">
+    <rect x="0" y="0" width="250" height="64" rx="32" fill="#22c55e" />
+    <text x="125" y="42" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">-10% DESCONTO</text>
+
+    <rect x="275" y="0" width="230" height="64" rx="32" fill="#f59e0b" />
+    <text x="390" y="42" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">+5% JUROS</text>
+  </g>
+
+  
+  <text x="680" y="390" font-family="sans-serif" font-size="86" font-weight="bold" fill="#ffffff">Financiamento</text>
+  <text x="680" y="485" font-family="sans-serif" font-size="86" font-weight="bold" fill="#60a5fa">Legal</text>
+
+  <text x="680" y="565" font-family="sans-serif" font-size="34" fill="#cbd5e1">Educação Financeira • Juros e Descontos</text>
+  <text x="680" y="635" font-family="sans-serif" font-size="28" fill="#94a3b8">Por Esther — 8º ano A</text>
+</svg>
